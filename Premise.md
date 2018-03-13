@@ -1,0 +1,1 @@
+The project aims to create a simple file-system implemented through the use of a binary file that replaces the disk. For the control of correct functioning, tests were carried out for each component and a simple Shell has been created that allows a user-friendly use through a simple interface enriched by the use of a custom color. format.
