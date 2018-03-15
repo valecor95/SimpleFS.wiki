@@ -1,5 +1,5 @@
 
-##PROJECT
+## PROJECT ##
 
 The file-system is a component of the operating system that provides the mechanisms of access and storage of data, allowing a uniform logical view of all information stored permanently on the device. It also allows to abstract from the physical characteristics of the supports of storage. In this simple implementation is used a tree structure:
 
